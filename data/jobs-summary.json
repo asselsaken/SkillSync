@@ -1,52 +1,52 @@
 {
-  "fetchedAt": "2026-12-10T01:30:16.709Z",
-  "jobs": 5340,
+  "fetchedAt": "2026-12-11T04:23:57.432Z",
+  "jobs": 5344,
   "companies": [
     {
       "slug": "affirm",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 225,
-      "relevant": 138,
-      "kept": 134
+      "fetched": 220,
+      "relevant": 135,
+      "kept": 131
     },
     {
       "slug": "airbnb",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 183,
-      "relevant": 54,
-      "kept": 53
+      "fetched": 179,
+      "relevant": 53,
+      "kept": 52
     },
     {
       "slug": "airtable",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 12,
-      "relevant": 1,
-      "kept": 1
+      "fetched": 11,
+      "relevant": 0,
+      "kept": 0
     },
     {
       "slug": "anthropic",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 683,
-      "relevant": 307,
-      "kept": 288
+      "fetched": 706,
+      "relevant": 315,
+      "kept": 295
     },
     {
       "slug": "asana",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 109,
-      "relevant": 38,
-      "kept": 37
+      "fetched": 113,
+      "relevant": 41,
+      "kept": 40
     },
     {
       "slug": "block",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 182,
+      "fetched": 183,
       "relevant": 35,
       "kept": 34
     },
@@ -54,7 +54,7 @@
       "slug": "brex",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 271,
+      "fetched": 278,
       "relevant": 72,
       "kept": 68
     },
@@ -79,8 +79,8 @@
       "board": "greenhouse",
       "ok": true,
       "fetched": 545,
-      "relevant": 252,
-      "kept": 241
+      "relevant": 250,
+      "kept": 239
     },
     {
       "slug": "cohere",
@@ -94,9 +94,9 @@
       "slug": "coinbase",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 253,
-      "relevant": 104,
-      "kept": 104
+      "fetched": 251,
+      "relevant": 105,
+      "kept": 105
     },
     {
       "slug": "cursor",
@@ -111,71 +111,71 @@
       "slug": "databricks",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 822,
-      "relevant": 471,
-      "kept": 461
+      "fetched": 818,
+      "relevant": 460,
+      "kept": 450
     },
     {
       "slug": "datadog",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 390,
+      "fetched": 383,
       "relevant": 60,
-      "kept": 59
+      "kept": 60
     },
     {
       "slug": "discord",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 29,
-      "relevant": 16,
-      "kept": 16
+      "fetched": 31,
+      "relevant": 15,
+      "kept": 15
     },
     {
       "slug": "dropbox",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 92,
-      "relevant": 46,
-      "kept": 46
+      "fetched": 93,
+      "relevant": 48,
+      "kept": 48
     },
     {
       "slug": "duolingo",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 63,
-      "relevant": 20,
-      "kept": 20
+      "fetched": 64,
+      "relevant": 21,
+      "kept": 21
     },
     {
       "slug": "elastic",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 354,
-      "relevant": 219,
-      "kept": 219
+      "fetched": 338,
+      "relevant": 218,
+      "kept": 218
     },
     {
       "slug": "elevenlabs",
       "board": "ashby",
       "ok": true,
-      "fetched": 87,
-      "relevant": 25,
-      "kept": 24
+      "fetched": 85,
+      "relevant": 26,
+      "kept": 25
     },
     {
       "slug": "figma",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 147,
-      "relevant": 42,
-      "kept": 40
+      "fetched": 149,
+      "relevant": 41,
+      "kept": 39
     },
     {
       "slug": "flexport",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 219,
+      "fetched": 225,
       "relevant": 29,
       "kept": 29
     },
@@ -183,15 +183,15 @@
       "slug": "gitlab",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 233,
-      "relevant": 105,
-      "kept": 100
+      "fetched": 234,
+      "relevant": 103,
+      "kept": 97
     },
     {
       "slug": "gusto",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 80,
+      "fetched": 84,
       "relevant": 29,
       "kept": 29
     },
@@ -199,15 +199,15 @@
       "slug": "harvey",
       "board": "ashby",
       "ok": true,
-      "fetched": 351,
-      "relevant": 75,
-      "kept": 75
+      "fetched": 343,
+      "relevant": 76,
+      "kept": 76
     },
     {
       "slug": "instacart",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 109,
+      "fetched": 111,
       "relevant": 29,
       "kept": 29
     },
@@ -215,7 +215,7 @@
       "slug": "klaviyo",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 125,
+      "fetched": 128,
       "relevant": 41,
       "kept": 41
     },
@@ -231,9 +231,9 @@
       "slug": "lyft",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 141,
-      "relevant": 58,
-      "kept": 58
+      "fetched": 145,
+      "relevant": 59,
+      "kept": 59
     },
     {
       "slug": "modal",
@@ -247,16 +247,16 @@
       "slug": "mongodb",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 441,
-      "relevant": 188,
-      "kept": 188
+      "fetched": 440,
+      "relevant": 185,
+      "kept": 185
     },
     {
       "slug": "notion",
       "board": "ashby",
       "ok": true,
-      "fetched": 171,
-      "relevant": 49,
+      "fetched": 172,
+      "relevant": 48,
       "kept": 35
     },
     {
@@ -271,23 +271,23 @@
       "slug": "okta",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 347,
-      "relevant": 180,
-      "kept": 180
+      "fetched": 343,
+      "relevant": 181,
+      "kept": 181
     },
     {
       "slug": "openai",
       "board": "ashby",
       "ok": true,
-      "fetched": 877,
-      "relevant": 447,
-      "kept": 427
+      "fetched": 902,
+      "relevant": 454,
+      "kept": 434
     },
     {
       "slug": "outreach",
       "board": "lever",
       "ok": true,
-      "fetched": 16,
+      "fetched": 15,
       "relevant": 6,
       "kept": 6
     },
@@ -303,9 +303,9 @@
       "slug": "peloton",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 47,
-      "relevant": 17,
-      "kept": 15
+      "fetched": 53,
+      "relevant": 18,
+      "kept": 16
     },
     {
       "slug": "perplexity",
@@ -319,7 +319,7 @@
       "slug": "pinterest",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 132,
+      "fetched": 131,
       "relevant": 68,
       "kept": 68
     },
@@ -327,9 +327,9 @@
       "slug": "plaid",
       "board": "ashby",
       "ok": true,
-      "fetched": 138,
-      "relevant": 47,
-      "kept": 46
+      "fetched": 142,
+      "relevant": 48,
+      "kept": 47
     },
     {
       "slug": "posthog",
@@ -343,25 +343,25 @@
       "slug": "ramp",
       "board": "ashby",
       "ok": true,
-      "fetched": 188,
-      "relevant": 43,
-      "kept": 42
+      "fetched": 185,
+      "relevant": 42,
+      "kept": 41
     },
     {
       "slug": "reddit",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 173,
-      "relevant": 92,
-      "kept": 92
+      "fetched": 176,
+      "relevant": 91,
+      "kept": 91
     },
     {
       "slug": "replit",
       "board": "ashby",
       "ok": true,
-      "fetched": 38,
-      "relevant": 21,
-      "kept": 21
+      "fetched": 36,
+      "relevant": 19,
+      "kept": 19
     },
     {
       "slug": "ro",
@@ -375,17 +375,17 @@
       "slug": "robinhood",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 184,
-      "relevant": 71,
-      "kept": 71
+      "fetched": 188,
+      "relevant": 72,
+      "kept": 72
     },
     {
       "slug": "roblox",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 259,
-      "relevant": 189,
-      "kept": 182
+      "fetched": 255,
+      "relevant": 190,
+      "kept": 183
     },
     {
       "slug": "runway",
@@ -399,9 +399,9 @@
       "slug": "samsara",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 313,
-      "relevant": 55,
-      "kept": 50
+      "fetched": 309,
+      "relevant": 54,
+      "kept": 49
     },
     {
       "slug": "scaleai",
@@ -423,15 +423,15 @@
       "slug": "snowflake",
       "board": "ashby",
       "ok": true,
-      "fetched": 412,
-      "relevant": 232,
-      "kept": 230
+      "fetched": 408,
+      "relevant": 230,
+      "kept": 228
     },
     {
       "slug": "sofi",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 60,
+      "fetched": 58,
       "relevant": 18,
       "kept": 18
     },
@@ -447,17 +447,17 @@
       "slug": "squarespace",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 22,
-      "relevant": 8,
-      "kept": 7
+      "fetched": 23,
+      "relevant": 9,
+      "kept": 8
     },
     {
       "slug": "stripe",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 739,
-      "relevant": 212,
-      "kept": 199
+      "fetched": 726,
+      "relevant": 207,
+      "kept": 194
     },
     {
       "slug": "supabase",
@@ -471,17 +471,17 @@
       "slug": "toast",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 275,
-      "relevant": 67,
-      "kept": 66
+      "fetched": 278,
+      "relevant": 69,
+      "kept": 68
     },
     {
       "slug": "twilio",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 110,
-      "relevant": 50,
-      "kept": 49
+      "fetched": 107,
+      "relevant": 52,
+      "kept": 51
     },
     {
       "slug": "twitch",
@@ -495,7 +495,7 @@
       "slug": "vanta",
       "board": "ashby",
       "ok": true,
-      "fetched": 49,
+      "fetched": 50,
       "relevant": 13,
       "kept": 13
     },
@@ -503,7 +503,7 @@
       "slug": "vercel",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 79,
+      "fetched": 78,
       "relevant": 29,
       "kept": 28
     },
@@ -511,7 +511,7 @@
       "slug": "verkada",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 349,
+      "fetched": 350,
       "relevant": 137,
       "kept": 129
     },
@@ -519,9 +519,9 @@
       "slug": "waymo",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 330,
-      "relevant": 181,
-      "kept": 174
+      "fetched": 336,
+      "relevant": 186,
+      "kept": 179
     },
     {
       "slug": "zapier",
@@ -535,9 +535,9 @@
       "slug": "zoox",
       "board": "lever",
       "ok": true,
-      "fetched": 248,
-      "relevant": 145,
-      "kept": 138
+      "fetched": 253,
+      "relevant": 148,
+      "kept": 141
     }
   ]
 }
