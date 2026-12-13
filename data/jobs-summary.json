@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T04:12:02.002Z",
+  "fetchedAt": "2026-12-13T02:52:43.196Z",
   "jobs": 5352,
   "companies": [
     {
@@ -78,15 +78,15 @@
       "slug": "cloudflare",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 553,
-      "relevant": 253,
-      "kept": 242
+      "fetched": 551,
+      "relevant": 252,
+      "kept": 241
     },
     {
       "slug": "cohere",
       "board": "ashby",
       "ok": true,
-      "fetched": 114,
+      "fetched": 117,
       "relevant": 36,
       "kept": 36
     },
@@ -94,7 +94,7 @@
       "slug": "coinbase",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 243,
+      "fetched": 245,
       "relevant": 102,
       "kept": 102
     },
@@ -271,15 +271,15 @@
       "slug": "okta",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 345,
-      "relevant": 182,
-      "kept": 182
+      "fetched": 343,
+      "relevant": 181,
+      "kept": 181
     },
     {
       "slug": "openai",
       "board": "ashby",
       "ok": true,
-      "fetched": 905,
+      "fetched": 904,
       "relevant": 455,
       "kept": 435
     },
@@ -319,7 +319,7 @@
       "slug": "pinterest",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 131,
+      "fetched": 130,
       "relevant": 69,
       "kept": 69
     },
@@ -399,9 +399,9 @@
       "slug": "samsara",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 314,
-      "relevant": 55,
-      "kept": 50
+      "fetched": 315,
+      "relevant": 54,
+      "kept": 49
     },
     {
       "slug": "scaleai",
@@ -423,9 +423,9 @@
       "slug": "snowflake",
       "board": "ashby",
       "ok": true,
-      "fetched": 410,
-      "relevant": 231,
-      "kept": 229
+      "fetched": 411,
+      "relevant": 232,
+      "kept": 230
     },
     {
       "slug": "sofi",
@@ -455,7 +455,7 @@
       "slug": "stripe",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 733,
+      "fetched": 732,
       "relevant": 211,
       "kept": 197
     },
@@ -479,9 +479,9 @@
       "slug": "twilio",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 109,
-      "relevant": 52,
-      "kept": 51
+      "fetched": 111,
+      "relevant": 54,
+      "kept": 53
     },
     {
       "slug": "twitch",
