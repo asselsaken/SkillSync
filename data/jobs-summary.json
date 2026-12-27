@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-26T16:51:54.483Z",
-  "jobs": 5207,
+  "fetchedAt": "2026-12-27T17:23:46.321Z",
+  "jobs": 5206,
   "companies": [
     {
       "slug": "affirm",
@@ -30,7 +30,7 @@
       "slug": "anthropic",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 737,
+      "fetched": 738,
       "relevant": 317,
       "kept": 297
     },
@@ -78,7 +78,7 @@
       "slug": "cloudflare",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 542,
+      "fetched": 541,
       "relevant": 254,
       "kept": 242
     },
@@ -111,9 +111,9 @@
       "slug": "databricks",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 719,
-      "relevant": 409,
-      "kept": 402
+      "fetched": 716,
+      "relevant": 406,
+      "kept": 399
     },
     {
       "slug": "datadog",
@@ -311,7 +311,7 @@
       "slug": "perplexity",
       "board": "ashby",
       "ok": true,
-      "fetched": 152,
+      "fetched": 153,
       "relevant": 65,
       "kept": 64
     },
@@ -375,9 +375,9 @@
       "slug": "robinhood",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 217,
-      "relevant": 90,
-      "kept": 90
+      "fetched": 218,
+      "relevant": 91,
+      "kept": 91
     },
     {
       "slug": "roblox",
@@ -399,17 +399,17 @@
       "slug": "samsara",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 313,
-      "relevant": 60,
-      "kept": 57
+      "fetched": 321,
+      "relevant": 59,
+      "kept": 56
     },
     {
       "slug": "scaleai",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 145,
-      "relevant": 73,
-      "kept": 72
+      "fetched": 150,
+      "relevant": 74,
+      "kept": 73
     },
     {
       "slug": "sierra",
@@ -455,7 +455,7 @@
       "slug": "stripe",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 721,
+      "fetched": 722,
       "relevant": 190,
       "kept": 181
     },
@@ -471,9 +471,9 @@
       "slug": "toast",
       "board": "greenhouse",
       "ok": true,
-      "fetched": 306,
-      "relevant": 58,
-      "kept": 58
+      "fetched": 307,
+      "relevant": 59,
+      "kept": 59
     },
     {
       "slug": "twilio",
@@ -535,7 +535,7 @@
       "slug": "zoox",
       "board": "lever",
       "ok": true,
-      "fetched": 286,
+      "fetched": 284,
       "relevant": 155,
       "kept": 147
     }
